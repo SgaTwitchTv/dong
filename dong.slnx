@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dong/dong.vcxproj" Id="7956f85d-f6cf-4c63-81f3-92befcadb5ac" />
+</Solution>
